@@ -1,0 +1,6 @@
+{
+  "name": "PhysixLab CALTech Learning Designer",
+  "description": "An interactive, technology-enhanced physics sandbox and lab simulator designed as a CALTech educational solution to enhance conceptual comprehension of classical mechanics for high school students, featuring a real-time projectile simulation, structured lab activities, and an AI Lab Partner powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
